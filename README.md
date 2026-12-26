@@ -2,11 +2,17 @@
 
 GitHub Pages 루트 사이트: <https://bikiman1374-max.github.io/>
 
-- [내년운세](https://bikiman1374-max.github.io/naenyeon-unse/) — 생년월일로 보는 2027년 운세와 월별 흐름
-- [웹툰](https://bikiman1374-max.github.io/webtoon/) — 세상창작 웹툰 작품 목록
-- [포트폴리오](https://bikiman1374-max.github.io/portfolio/) — 세상창작 · AI 콘텐츠 스튜디오 (쇼츠 & 웹툰)
+인스팅트안 첫 화면(연한 초록 + 철이 캐릭터)을 반영한 세상창작 종합 홈페이지입니다.
+
+- **웹툰** — 《철이 일기》 1·2화, 「시온의 문턱에서 — 잔향」: <https://bikiman1374-max.github.io/webtoon/index.html>
+- **유튜브 쇼츠** — 물건의 역사: <https://www.youtube.com/@이철-q4n/shorts>
+- **블로그·창작 기록** — 네이버 블로그·포스타입·포트폴리오
+- **내년운세** — <https://bikiman1374-max.github.io/naenyeon-unse/>
+- **가족 가게** — 일반식품 · 오픈 준비 중
 
 ## 파일
-- `index.html` — 루트 허브 페이지
+- `index.html` — 루트 첫 화면 (글꼴·그림을 파일 안에 넣은 단일 HTML)
 - `naver49d9e3e6ae7dcda715fc555273fbdcc4.html` — 네이버 서치어드바이저 소유확인 파일
+- `google0f52a95a04b7f5b1.html` — 구글 서치 콘솔 소유확인 파일
+- `robots.txt`, `sitemap.xml` — 검색 수집 설정
 - `.nojekyll` — Jekyll 처리 비활성화
