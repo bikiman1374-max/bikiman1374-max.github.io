@@ -12,6 +12,7 @@ GitHub Pages 루트 사이트: <https://bikiman1374-max.github.io/>
 
 ## 파일
 - `index.html` — 루트 첫 화면 (글꼴·그림을 파일 안에 넣은 단일 HTML)
+- `assets/bgm.mp3` — 첫 화면 배경음악 「새해의 문턱」 (오른쪽 아래 `♪ 음악` 버튼으로 켜고 끔)
 - `naver49d9e3e6ae7dcda715fc555273fbdcc4.html` — 네이버 서치어드바이저 소유확인 파일
 - `google0f52a95a04b7f5b1.html` — 구글 서치 콘솔 소유확인 파일
 - `robots.txt`, `sitemap.xml` — 검색 수집 설정
