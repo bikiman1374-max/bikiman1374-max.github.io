@@ -4,7 +4,7 @@ GitHub Pages 루트 사이트: <https://bikiman1374-max.github.io/>
 
 인스팅트안 첫 화면(연한 초록 + 철이 캐릭터)을 반영한 세상창작 종합 홈페이지입니다.
 
-- **웹툰** — 《철이 일기》 1·2화, 「시온의 문턱에서 — 잔향」: <https://bikiman1374-max.github.io/webtoon/index.html>
+- **웹툰** — 《철이 일기》 1·2화, 「시온의 문턱에서 — 잔향」, 《깨진 달》(인스팅트 · 단편 웹툰): <https://bikiman1374-max.github.io/webtoon/index.html>
 - **유튜브 쇼츠** — 물건의 역사: <https://www.youtube.com/@이철-q4n/shorts>
 - **블로그·창작 기록** — 네이버 블로그·포스타입·포트폴리오
 - **내년운세** — <https://bikiman1374-max.github.io/naenyeon-unse/>
