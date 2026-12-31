@@ -217,7 +217,7 @@ details.adv[open]>summary{border-bottom:1px solid var(--line)}
 <div class="wrap">
   <header class="top">
     <div>
-      <h1>세상창작 포토 스튜디오 <span class="ver">v2.0</span></h1>
+      <h1>세상창작 포토 스튜디오 <span class="ver">v2.1</span></h1>
       <p class="sub">사진을 고르면 <b>키 없이 무료로</b> 바로 밝기·색감을 보정하고, AI 화보·배경 정리는 제미나이·챗GPT에 복사·붙여넣기 한 번으로.</p>
     </div>
     <span class="badge free" id="keyBadge">무료 · 키 필요 없음</span>
@@ -395,7 +395,7 @@ details.adv[open]>summary{border-bottom:1px solid var(--line)}
       <span id="shareText">공유 문구: 세상창작 포토 스튜디오 · https://bikiman1374-max.github.io/</span>
       <button class="btn ghost small" id="copyShare" type="button">공유 문구 복사</button>
     </div>
-    <div class="fine">v2.0 · 사진과 API 키는 이 브라우저 안에서만 쓰이고 어디로도 보내지 않아요.</div>
+    <div class="fine">v2.1 · 사진과 API 키는 이 브라우저 안에서만 쓰이고 어디로도 보내지 않아요.</div>
   </footer>
 </div>
 
@@ -409,7 +409,7 @@ details.adv[open]>summary{border-bottom:1px solid var(--line)}
   var SHARE_TEXT = BRAND + " · " + HOME;
   var GEMINI_URL = "https://gemini.google.com/app";
   var CHATGPT_URL = "https://chatgpt.com/";
-  var VERSION = "v2.0";
+  var VERSION = "v2.1";
   var MAX_SIDE = 1280;
 
   /* ---------- 목적·고치기 문구 ---------- */
@@ -427,8 +427,8 @@ details.adv[open]>summary{border-bottom:1px solid var(--line)}
     ],
     fixCommon: "누른 버튼은 지금 화면에 바로 적용되고, AI 프롬프트에도 같은 요청이 담겨요.",
     keep: "원본 사진의 얼굴·이목구비·옷·색깔·상태를 그대로 두고 만들어요.",
-    keepKo: "가장 중요(절대 금지): 사진 속 모든 인물의 얼굴·눈·코·입·얼굴형·표정·피부결·머리카락·체형·옷을 절대 바꾸거나 미화/재생성하지 마세요. 다른 사람처럼 보이지 않게 원본 픽셀의 인물 그대로 두고, 요청한 조명·색감·배경 요소만 수정하세요.",
-    keepEn: "CRITICAL — DO NOT alter, regenerate, beautify, smooth, or reshape ANY person's face, eyes, nose, mouth, face shape, expression, skin texture, hair, body, or clothing. Keep every person 100% identical to the original photo; adjust only the requested lighting, color, or background elements.",
+    keepKo: "눈·코·입의 모양·위치·비율은 원본 그대로 유지해 누가 봐도 같은 사람으로 보이게 하세요. 얼굴이 부어 보이거나 살쪄 보이지 않게 턱선과 볼 라인의 부기·그림자만 자연스럽게 정리하고, 체형·몸매도 배경 선이 휘지 않는 선에서 자연스럽게 날씬해 보이게 다듬어 주세요(과한 보정·다른 사람처럼 바꾸기 금지). 나머지 조명·피부톤·색감·배경·질감은 아래 요청대로 자연스럽게 다듬어 주세요.",
+    keepEn: "Keep the exact shape, placement, and proportions of the eyes, nose, and mouth unchanged so the person is clearly recognizable as the same person. Subtly reduce puffiness and shadows around the jawline and cheeks so the face does not look bloated, and gently refine the body silhouette to look naturally slimmer without warping background lines (no over-editing or turning them into a different person). Freely enhance lighting, skin tone, color balance, background, and texture as requested below.",
     aiOn: "이 사진은 AI가 만들거나 일부를 바꾼 사진입니다. 실제와 다를 수 있습니다.",
     aiOff: "따로 표시하지 않아요.",
     aiWarn: "판매·광고 사진에서 물건 모양·흠집·색을 바꾸면 반드시 켜 주세요."
@@ -727,7 +727,7 @@ details.adv[open]>summary{border-bottom:1px solid var(--line)}
     var pre = currentPreset(), pc = currentPurpose();
     var lines = [];
     if(state.keep){
-      lines.push("[가장 중요 — 얼굴 보존]");
+      lines.push("[가장 중요 — 인물 정체성 유지]");
       lines.push(COPY.keepKo);
       lines.push("");
     }
@@ -762,7 +762,7 @@ details.adv[open]>summary{border-bottom:1px solid var(--line)}
   function buildPromptEn(){
     var pre = currentPreset();
     var parts = [];
-    if(state.keep) parts.push(COPY.keepEn);
+    if(state.keep) parts.push("[MOST IMPORTANT — Keep Person's Identity]\n" + COPY.keepEn);
     if(pre) parts.push(pre.en + ".");
     else parts.push("naturally enhance the attached photo, keep its original mood, avoid over-editing.");
     parts.push("lighting: " + (OPT_EN.lighting[state.options.lighting]||state.options.lighting) + ".");
